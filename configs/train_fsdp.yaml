@@ -1,0 +1,3 @@
+# FSDP training configuration placeholder.
+training: {}
+fsdp: {}
