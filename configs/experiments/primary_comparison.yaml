@@ -1,0 +1,11 @@
+experiment:
+  id: primary_two_seed_confirmation
+  status: draft
+  control: B1_uniform
+  treatment: null
+  seeds: [20260824, 20260901]
+  equalize_by: training_steps_and_examples
+  decision_rule: null
+  prompt_suite_version: null
+  evaluator_versions: {}
+

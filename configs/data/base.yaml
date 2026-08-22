@@ -1,0 +1,15 @@
+dataset:
+  name: openvid_subset
+  manifest_version: null
+  source_terms_verified: false
+  max_candidate_clips: 2000
+  selected_clips: 400
+  clip_seconds: 4
+  resolution: [256, 256]
+
+selection:
+  policy: uniform
+  seed: 20260824
+  deduplicate: true
+  feature_version: null
+

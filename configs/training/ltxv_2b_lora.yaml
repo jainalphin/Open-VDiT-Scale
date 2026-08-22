@@ -1,0 +1,25 @@
+run:
+  id: null
+  baseline_id: E0
+  seed: 20260824
+
+model:
+  repository: Lightricks/LTX-Video
+  revision: null
+  checkpoint: null
+
+adapter:
+  method: lora
+  rank: null
+
+training:
+  max_steps: 200
+  precision: bf16
+  gradient_checkpointing: true
+  resume_from: null
+
+evidence:
+  dataset_manifest: null
+  environment_lock: null
+  output_manifest: null
+

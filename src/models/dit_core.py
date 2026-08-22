@@ -1,1 +1,0 @@
-"""Diffusion transformer core model."""

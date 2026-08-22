@@ -1,0 +1,13 @@
+service:
+  max_concurrency: 1
+  queue_limit: 8
+  request_timeout_seconds: 600
+  health_endpoint: /health
+  readiness_endpoint: /ready
+
+benchmark:
+  concurrency: [1, 2, 4]
+  report_percentiles: [50, 95]
+  record_peak_memory: true
+  record_cost_per_request: true
+

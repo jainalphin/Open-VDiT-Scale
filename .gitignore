@@ -4,3 +4,27 @@
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# Large or generated research artifacts
+data/raw/
+data/processed/
+data/shards/
+checkpoints/
+outputs/
+wandb/
+*.mp4
+*.webm
+*.tar
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.nsys-rep
+
+# Keep small, reviewable evidence manifests and fixtures
+!data/manifests/**
+!data/samples/**
+!data/splits/**
+
+# Local historical prototype; preserved outside the public project
+archive/
